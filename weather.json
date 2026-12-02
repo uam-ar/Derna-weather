@@ -5,64 +5,64 @@
     "lon": 22.6367,
     "timezone": "Africa/Tripoli",
     "source": "open-meteo",
-    "generated_utc": "2026-12-01T06:46:10.463285+00:00"
+    "generated_utc": "2026-12-02T04:20:18.312894+00:00"
   },
   "current": {
-    "temperature_c": 16.3,
-    "feels_like_c": 15.3,
-    "humidity_pct": 79,
-    "wind_speed_kmh": 12.3,
-    "weather_code": 3
+    "temperature_c": 15.0,
+    "feels_like_c": 11.1,
+    "humidity_pct": 69,
+    "wind_speed_kmh": 25.7,
+    "weather_code": 2
   },
   "daily": [
     {
-      "date": "2026-12-01",
-      "tmax_c": 16.9,
-      "tmin_c": 15.1,
-      "weather_code": 80,
-      "precip_prob_pct": 78
-    },
-    {
       "date": "2026-12-02",
-      "tmax_c": 15.8,
-      "tmin_c": 14.3,
+      "tmax_c": 16.1,
+      "tmin_c": 13.8,
       "weather_code": 61,
-      "precip_prob_pct": 5
+      "precip_prob_pct": 23
     },
     {
       "date": "2026-12-03",
-      "tmax_c": 14.8,
+      "tmax_c": 15.6,
       "tmin_c": 13.6,
       "weather_code": 61,
-      "precip_prob_pct": 15
+      "precip_prob_pct": 20
     },
     {
       "date": "2026-12-04",
-      "tmax_c": 16.7,
-      "tmin_c": 13.6,
+      "tmax_c": 16.1,
+      "tmin_c": 13.9,
       "weather_code": 3,
-      "precip_prob_pct": 1
+      "precip_prob_pct": 2
     },
     {
       "date": "2026-12-05",
-      "tmax_c": 17.5,
-      "tmin_c": 13.6,
+      "tmax_c": 17.6,
+      "tmin_c": 13.4,
       "weather_code": 3,
-      "precip_prob_pct": 17
+      "precip_prob_pct": 15
     },
     {
       "date": "2026-12-06",
-      "tmax_c": 16.5,
-      "tmin_c": 13.7,
+      "tmax_c": 17.6,
+      "tmin_c": 13.2,
       "weather_code": 2,
-      "precip_prob_pct": 25
+      "precip_prob_pct": 18
     },
     {
       "date": "2026-12-07",
-      "tmax_c": 15.1,
-      "tmin_c": 12.9,
+      "tmax_c": 15.4,
+      "tmin_c": 13.1,
       "weather_code": 80,
-      "precip_prob_pct": 29
+      "precip_prob_pct": 47
+    },
+    {
+      "date": "2026-12-08",
+      "tmax_c": 14.6,
+      "tmin_c": 13.5,
+      "weather_code": 80,
+      "precip_prob_pct": 49
     }
   ]
 }
