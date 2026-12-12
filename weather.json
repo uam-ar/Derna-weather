@@ -5,64 +5,64 @@
     "lon": 22.6367,
     "timezone": "Africa/Tripoli",
     "source": "open-meteo",
-    "generated_utc": "2026-12-11T14:56:39.157031+00:00"
+    "generated_utc": "2026-12-12T07:38:59.703167+00:00"
   },
   "current": {
-    "temperature_c": 17.8,
-    "feels_like_c": 14.7,
-    "humidity_pct": 56,
-    "wind_speed_kmh": 19.4,
+    "temperature_c": 14.0,
+    "feels_like_c": 10.0,
+    "humidity_pct": 63,
+    "wind_speed_kmh": 21.9,
     "weather_code": 1
   },
   "daily": [
     {
-      "date": "2026-12-11",
-      "tmax_c": 18.8,
-      "tmin_c": 13.5,
-      "weather_code": 3,
-      "precip_prob_pct": 3
-    },
-    {
       "date": "2026-12-12",
-      "tmax_c": 18.1,
-      "tmin_c": 12.7,
+      "tmax_c": 17.9,
+      "tmin_c": 12.6,
       "weather_code": 3,
       "precip_prob_pct": 3
     },
     {
       "date": "2026-12-13",
-      "tmax_c": 17.2,
+      "tmax_c": 17.1,
       "tmin_c": 14.6,
-      "weather_code": 3,
-      "precip_prob_pct": 38
+      "weather_code": 80,
+      "precip_prob_pct": 45
     },
     {
       "date": "2026-12-14",
-      "tmax_c": 17.3,
-      "tmin_c": 10.7,
+      "tmax_c": 17.6,
+      "tmin_c": 10.9,
       "weather_code": 3,
-      "precip_prob_pct": 5
+      "precip_prob_pct": 13
     },
     {
       "date": "2026-12-15",
-      "tmax_c": 17.1,
-      "tmin_c": 13.1,
+      "tmax_c": 16.4,
+      "tmin_c": 12.9,
       "weather_code": 80,
-      "precip_prob_pct": 73
+      "precip_prob_pct": 87
     },
     {
       "date": "2026-12-16",
-      "tmax_c": 15.7,
-      "tmin_c": 13.1,
+      "tmax_c": 14.5,
+      "tmin_c": 13.0,
       "weather_code": 80,
-      "precip_prob_pct": 64
+      "precip_prob_pct": 87
     },
     {
       "date": "2026-12-17",
-      "tmax_c": 16.6,
-      "tmin_c": 12.5,
+      "tmax_c": 16.1,
+      "tmin_c": 13.7,
       "weather_code": 3,
-      "precip_prob_pct": 23
+      "precip_prob_pct": 7
+    },
+    {
+      "date": "2026-12-18",
+      "tmax_c": 17.9,
+      "tmin_c": 12.3,
+      "weather_code": 2,
+      "precip_prob_pct": 8
     }
   ]
 }
