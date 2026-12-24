@@ -2,7 +2,7 @@
   "meta": {
     "source": "WMO CAP (Libyan National Meteorological Centre)",
     "feed": "https://cap-sources.s3.amazonaws.com/ly-nmc-ar/rss.xml",
-    "generated_utc": "2026-12-24T13:43:00.129951+00:00"
+    "generated_utc": "2026-12-24T19:56:35.001519+00:00"
   },
   "alerts": [
     {
