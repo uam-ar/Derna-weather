@@ -5,50 +5,50 @@
     "lon": 22.6367,
     "timezone": "Africa/Tripoli",
     "source": "open-meteo",
-    "generated_utc": "2026-12-31T02:34:53.224300+00:00"
+    "generated_utc": "2026-12-31T10:40:56.049188+00:00"
   },
   "current": {
-    "temperature_c": 10.7,
-    "feels_like_c": 9.4,
-    "humidity_pct": 93,
-    "wind_speed_kmh": 8.4,
-    "weather_code": 1
+    "temperature_c": 17.6,
+    "feels_like_c": 16.8,
+    "humidity_pct": 58,
+    "wind_speed_kmh": 5.2,
+    "weather_code": 0
   },
   "daily": [
     {
       "date": "2026-12-31",
       "tmax_c": 18.1,
-      "tmin_c": 10.2,
+      "tmin_c": 10.3,
       "weather_code": 2,
-      "precip_prob_pct": 3
+      "precip_prob_pct": 0
     },
     {
       "date": "2027-01-01",
-      "tmax_c": 18.6,
-      "tmin_c": 12.8,
+      "tmax_c": 18.7,
+      "tmin_c": 12.9,
       "weather_code": 3,
       "precip_prob_pct": 0
     },
     {
       "date": "2027-01-02",
-      "tmax_c": 17.9,
-      "tmin_c": 12.0,
+      "tmax_c": 17.7,
+      "tmin_c": 11.8,
       "weather_code": 3,
       "precip_prob_pct": 0
     },
     {
       "date": "2027-01-03",
-      "tmax_c": 17.3,
-      "tmin_c": 12.1,
+      "tmax_c": 17.7,
+      "tmin_c": 11.8,
       "weather_code": 3,
       "precip_prob_pct": 0
     },
     {
       "date": "2027-01-04",
-      "tmax_c": 17.8,
-      "tmin_c": 11.6,
-      "weather_code": 63,
-      "precip_prob_pct": 15
+      "tmax_c": 15.2,
+      "tmin_c": 10.4,
+      "weather_code": 61,
+      "precip_prob_pct": 28
     },
     {
       "date": "2027-01-05",
@@ -62,7 +62,7 @@
       "tmax_c": 14.5,
       "tmin_c": 11.1,
       "weather_code": 80,
-      "precip_prob_pct": 20
+      "precip_prob_pct": 28
     }
   ]
 }
